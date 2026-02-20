@@ -1,6 +1,7 @@
 import os
-from fastapi import FastAPI
+from fastapi import FastAPI, File, UploadFile
 from dotenv import load_dotenv
+from config.fileController import upload_pdf_file
 
 # Load environment variables from .env file
 load_dotenv()
@@ -21,6 +22,12 @@ def health_check():
 
 # @app.get("/pdf-extractor") REST API Endopint -> upload PDF (upto 100 MB) -> extract text + pictures + Charts -> vectorise -> store in vectore database + metadata in db 
 
+@app.post("/upload")
+def upload(file: UploadFile = File(...)):
+    """
+    Endpoint to upload a PDF file. 
+    """
+    return upload_pdf_file(file)
 
 
 

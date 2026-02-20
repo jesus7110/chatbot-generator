@@ -4,7 +4,7 @@ from pathlib import Path
 
 # Define the path where the database will be created
 PROJECT_ROOT = Path(__file__).parent.parent
-DB_PATH = PROJECT_ROOT / "FileStorage.db"
+DB_PATH = PROJECT_ROOT / "data" / "db" / "FileStorage.db"
 
 def create_database(db_path=DB_PATH):
     """

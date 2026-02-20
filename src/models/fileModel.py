@@ -2,9 +2,9 @@ import sqlite3
 from pathlib import Path
 from typing import List, Dict, Optional, Any
 
-# Assuming the FileStorage.db is in the root directory relative to this model script
+# Assuming the FileStorage.db is in the data/db directory relative to the project root
 PROJECT_ROOT = Path(__file__).parent.parent.parent
-DB_PATH = PROJECT_ROOT / "FileStorage.db"
+DB_PATH = PROJECT_ROOT / "data" / "db" / "FileStorage.db"
 
 def get_connection():
     """Helper function to get a database connection that returns rows as dicts."""

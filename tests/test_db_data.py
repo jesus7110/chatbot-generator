@@ -5,7 +5,7 @@ from pathlib import Path
 
 # Path to the database
 PROJECT_ROOT = Path(__file__).parent.parent
-DB_PATH = PROJECT_ROOT / "FileStorage.db"
+DB_PATH = PROJECT_ROOT / "data" / "db" / "FileStorage.db"
 
 def insert_dummy_data(db_path=DB_PATH):
     """
